@@ -1,0 +1,73 @@
+<!doctype html>
+
+<html>
+
+<head>
+
+  <meta charset="utf-8">
+
+  <title>thirumagal - Glass</title>
+
+  <style>
+
+    html,body{height:100%;margin:0;background:linear-gradient(135deg,#e6edf3 0%, #cfe7f0 100%);display:flex;align-items:center;justify-content:center;font-family: 'Poppins', sans-serif;}
+
+    .card {
+
+      width:360px;
+
+      padding:30px;
+
+      border-radius:18px;
+
+      backdrop-filter: blur(8px);
+
+      background: rgba(255,255,255,0.55);
+
+      box-shadow: 0 8px 30px rgba(16,24,40,0.12);
+
+      text-align:center;
+
+    }
+
+    .card h1 {
+
+      margin:0;
+
+      font-size:2.2rem;
+
+      color:#0f172a;
+
+      letter-spacing:1px;
+
+    }
+
+    .card p {
+
+      margin:8px 0 0;
+
+      color:#334155;
+
+      font-size:0.95rem;
+
+      opacity:0.85;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="card">
+
+    <h1>thirumagal</h1>
+
+    <p>Your name, styled with a glass card</p>
+
+  </div>
+
+</body>
+
+</html>
